@@ -11,12 +11,15 @@ Este documento descreve os detalhes sobre as características do software Delive
 # 2.1 Oportunidade de Negócios
 Apesar da disponibilidade de ferramentas digitais,os estabelecimentos de Delivery ainda possuem uma grande dificuldade para gerenciar seus pedidos. Que na maioria das vezes é controlado de forma manual ou gera um retrabalho.
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação .
-# 2.2 Instrução do Problema
+# 2.2 Instrução do problema
 |O problema seria |  a dificuldade |
 | ------------- | ------------- |
 | que afeta  | o dono do estabelecimento|
 | cujo impacto é  |Perda de vários pedidos e clientes |
 | e uma boa solução seria  | Um software para cadastrar os pedidos e substituir o contrele manual |
+
+
+
 
 
 
